@@ -42,7 +42,6 @@ header {visibility: hidden;}
     border: 1px solid #7c6af7 !important;
     color: #a89ef5 !important;
     border-radius: 10px !important;
-    width: 100% !important;
 }
 hr { border-color: #2a2a2e !important; }
 
